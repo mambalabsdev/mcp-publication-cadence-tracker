@@ -1,5 +1,7 @@
 # Publication Cadence Tracker MCP Server
 
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-publication-cadence-tracker/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-publication-cadence-tracker)
+
 [![npm](https://img.shields.io/npm/v/@mambalabsdev/mcp-publication-cadence-tracker)](https://www.npmjs.com/package/@mambalabsdev/mcp-publication-cadence-tracker)
 [![MCP](https://img.shields.io/badge/MCP-server-blue)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
