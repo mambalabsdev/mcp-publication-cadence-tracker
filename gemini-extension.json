@@ -1,0 +1,25 @@
+{
+  "name": "mcp-publication-cadence-tracker",
+  "version": "1.3.1",
+  "description": "MCP server for the Mamba Labs Publication Cadence Tracker actor on Apify. Give it a company domain and it returns how much long-form work that company publishes per month and whether the rate is rising or falling, as flat Clay-ready JSON.",
+  "mcpServers": {
+    "mcp-publication-cadence-tracker": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-publication-cadence-tracker"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
