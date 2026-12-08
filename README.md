@@ -1,6 +1,6 @@
 # Publication Cadence Tracker MCP Server
 
-[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-publication-cadence-tracker/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-publication-cadence-tracker)
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-publication-cadence-tracker/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-publication-cadence-tracker) <a href="https://serverdex.io/server/com-mambabuilt-mcp-publication-cadence-tracker?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="Publication Cadence Tracker: listed on Serverdex" width="123" height="40" loading="lazy"></a>
 
 [![npm](https://img.shields.io/npm/v/@mambalabsdev/mcp-publication-cadence-tracker)](https://www.npmjs.com/package/@mambalabsdev/mcp-publication-cadence-tracker)
 [![MCP](https://img.shields.io/badge/MCP-server-blue)](https://modelcontextprotocol.io)
